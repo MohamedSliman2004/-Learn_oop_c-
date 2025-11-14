@@ -4,55 +4,35 @@
 using namespace std;
 
 
-class Rect{
-
-  //member function عاديه
-
-  //most replayde
-
-
-
-
+class TY{
 
   public:
 
-      int width ;
-      int height;
+    string name;
 
-    //member function
-    
-    // void print(){
-    //   cout<<"result : "<<width*height<<endl;
-    // }
+    void print(TY m1){
+      cout<<"my name Is : "<<name<<endl;
+    }
 
-    //most replayde
-
-    int print();
+    void set(TY m2){
+      cout<<"my name Is : "<<m2.name<<endl;
+    }
 
   
 
-
-
 };
-// تعريف
-int Rect::print()
-{
-  return width * height;
-}
+
 
 int main(){
 
+  TY ob1;
+  TY ob2;
+  ob1.name = "mohamed";
+  ob2.name = "hassan";
 
-    Rect ob1;
-    Rect ob2;
-
-    ob1.width= 30;
-    ob1.height=10;
-    cout<<ob1.print()<<endl;
-
-    ob2.width= 40;
-    ob2.height=15;
-    cout<<ob2.print()<<endl;
+  ob1.print(ob2);
+  ob1.set(ob2);
+  
     
 
 
