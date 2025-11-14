@@ -4,34 +4,51 @@
 using namespace std;
 
 
-class TY{
+class company{
 
   public:
 
-    string name;
+      int id;
+      string name;
+      int salary;
 
-    void print(TY m1){
-      cout<<"my name Is : "<<name<<endl;
-    }
+      void set(int i , string n , int sal){
+        id = i;
+        name = n;
+        salary  =sal;
+      }
 
-    void set(TY m2){
-      cout<<"my name Is : "<<m2.name<<endl;
-    }
+      void print()
+      {
+        cout<<"id emplye : "<<id<<endl;
+        cout<<"name emplye : "<<name<<endl;
+        cout<<"salary emplye : "<<salary<<endl;
+        cout<<"*******------**********"<<endl;
+}
+
+
 
   
 
 };
 
 
+
+
+
+
 int main(){
 
-  TY ob1;
-  TY ob2;
-  ob1.name = "mohamed";
-  ob2.name = "hassan";
+company emp1;
+company emp2;
 
-  ob1.print(ob2);
-  ob1.set(ob2);
+emp1.set(1 , "mohamed" , 5000);
+emp1.print();
+
+emp2.set(2 , "hassan" , 8000);
+emp2.print();
+
+
   
     
 
