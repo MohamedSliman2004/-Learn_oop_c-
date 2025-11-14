@@ -5,7 +5,8 @@ using namespace std;
 
 
 class Book{
-
+// public : 
+// ممكن تاكسس علي القيمه من الكلاس او انت مان
   public:
 
       string name;
