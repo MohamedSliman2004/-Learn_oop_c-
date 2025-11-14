@@ -4,46 +4,56 @@
 using namespace std;
 
 
-class Book{
-// public : 
-// ممكن تاكسس علي القيمه من الكلاس او انت مان
+class Rect{
+
+  //member function عاديه
+
+  //most replayde
+
+
+
+
+
   public:
 
-      string name;
-      string author;
-      int price;
-      int pages;
+      int width ;
+      int height;
 
-      string print(){
-        cout<<"name book : "<<name<<endl;
-        cout<<"name author : "<<author<<endl;
-        cout<<"price book : "<<price<<endl;
-        cout<<"pages book : "<<price<<endl;
+    //member function
+    
+    // void print(){
+    //   cout<<"result : "<<width*height<<endl;
+    // }
 
-        cout<<"*********-----**********"<<endl;
-      }
+    //most replayde
+
+    int print();
+
+  
+
+
 
 };
+// تعريف
+int Rect::print()
+{
+  return width * height;
+}
 
 int main(){
 
-  Book book1;
-  Book book2;
 
-  book1.name = "anime";
-  book1.author = "togach";
-  book1.price = 100;
-  book1.pages = 190;
+    Rect ob1;
+    Rect ob2;
 
-  book1.print();
+    ob1.width= 30;
+    ob1.height=10;
+    cout<<ob1.print()<<endl;
 
-  book2.name = "Zooro";
-  book2.author = "one";
-  book2.price = 10;
-  book2.pages = 1000;
-
-  book2.print();
-  
+    ob2.width= 40;
+    ob2.height=15;
+    cout<<ob2.print()<<endl;
+    
 
 
   return 0 ;
